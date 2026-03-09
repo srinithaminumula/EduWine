@@ -5,14 +5,11 @@ In addition, EduWine also connects teachers with employers or educational instit
 Technologies used :- 
 
 Frontend :-
-
 React.js
 Tailwind CSS
 
 Backend :-
-
 Node Js
 
 Database :-
-
 PosstgreSQL
